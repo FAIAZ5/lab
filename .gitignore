@@ -1,5 +1,4 @@
 *.log
-secrets.env
 thumbs.db
 /build
 /notes/private.md
